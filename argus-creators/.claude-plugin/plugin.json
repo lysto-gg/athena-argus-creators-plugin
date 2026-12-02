@@ -1,7 +1,7 @@
 {
   "name": "argus-creators",
-  "description": "Find YouTube and Twitch creators for your brand with Argus: brand research, a scored creator shortlist, campaign plans with budgets, and a creator brief.",
-  "version": "0.2.3",
+  "description": "Plan YouTube and Twitch creator campaigns with Argus: brand research, suggested channels that match your campaign brief for you to review, draft campaign plans with budgets, and a creator brief.",
+  "version": "0.2.4",
   "author": {
     "name": "Athena Gaming",
     "email": "hi@athenagaming.gg",

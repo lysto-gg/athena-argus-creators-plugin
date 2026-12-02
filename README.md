@@ -1,7 +1,8 @@
 # Argus Creators for Claude
 
-Find YouTube and Twitch creators for your brand from Claude: brand research, a scored creator shortlist, campaign
-plans with budgets, and a creator brief, powered by [Argus](https://arguscreators.com).
+Plan YouTube and Twitch creator campaigns from Claude: brand research, suggested channels that match your campaign
+brief for you to review, draft campaign plans with budgets, and a creator brief, powered by
+[Argus](https://arguscreators.com). Argus only suggests; you decide which channels to consider and whom to contact.
 
 ## Install
 
@@ -21,18 +22,18 @@ email you, then **Allow**. No API key is needed.
 ## What you can ask
 
 - "Give me a quick look at https://www.boat-lifestyle.com" (works without signing in)
-- "Find creators for https://www.tesla.com" (a full search takes a few minutes)
+- "Find channels for a campaign for https://www.tesla.com" (a full search takes a few minutes)
 - "Show the campaign plans" · "Show the creator brief"
-- "Remove <creator>, they're too expensive" · "Find more creators like the good ones"
+- "Set <channel> aside, it's over our budget" · "Find more channels like the ones I marked as a match"
 
 ## What's inside
 
 | Part | |
 |---|---|
 | `argus-creators/.mcp.json` | The Argus MCP server, `https://arguscreators.com/mcp` |
-| `skills/find-creators` | Glimpse or start a search, follow it, show the shortlist; refine the research and re-run |
-| `skills/review-shortlist` | Compare, rate, remove, restore and select creators; add one by link; find more |
-| `skills/campaign-plan` | Read and adjust campaign plans and budgets |
+| `skills/find-creators` | Glimpse or start a search, follow it, show the suggested channels for you to review; refine the research and re-run |
+| `skills/review-shortlist` | Your edits to the suggested channels: mark a match, set aside or bring back, select for outreach; add one by link; find similar |
+| `skills/campaign-plan` | Read and adjust draft campaign plans and budgets |
 | `skills/creator-brief` | Read, edit or rewrite the creator brief |
 
 ## Privacy and support

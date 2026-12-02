@@ -1,6 +1,6 @@
 {
   "name": "argus-creators",
-  "description": "Athena Gaming's Claude plugins: Argus, creator discovery and campaign planning for brands.",
+  "description": "Athena Gaming's Claude plugins: Argus, campaign planning with YouTube and Twitch channels for brands.",
   "owner": {
     "name": "Athena Gaming",
     "email": "hi@athenagaming.gg"
@@ -9,7 +9,7 @@
     {
       "name": "argus-creators",
       "source": "./argus-creators",
-      "description": "Find YouTube and Twitch creators for your brand with Argus."
+      "description": "Plan creator campaigns with Argus: channels matched to your brief, for you to review."
     }
   ]
 }

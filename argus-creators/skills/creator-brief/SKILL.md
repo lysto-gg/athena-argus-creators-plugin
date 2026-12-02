@@ -1,14 +1,16 @@
 ---
 name: creator-brief
-description: Read and edit the Argus creator brief for a search. Use when the user asks for the creator brief, talking points, dos and don'ts, the brief link to send creators, or wants to change or rewrite the brief.
+description: Read and edit the Argus creator brief for a search. Use when the user asks for the creator brief, talking points, dos and don'ts, the brief link to send to channels, or wants to change or rewrite the brief.
 ---
 
 # Argus creator brief
 
+The brief describes the brand's product and campaign for the channels the user chooses to contact.
+
 For one search (`runId`):
 
 1. **Read it:** `get_brief` returns the problem, solution, proof, facts, who it is for, talking points, dos and don'ts,
-   the public link (`publicUrl`, safe to send to creators) and the state of its two example videos.
+   the public link (`publicUrl`, safe to send to channels) and the state of its two example videos.
 2. **Edit one part:** `edit_brief` with `field` and `value`:
    - `problem`, `solution`, `whoFor`: text;
    - `proof`: `{ "text": ..., "sourceUrl": ... }`;
